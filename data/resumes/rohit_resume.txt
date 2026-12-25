@@ -1,0 +1,76 @@
+ROHIT JANGID
+Frontend Developer | React.js | Angular | Next.js
+￼+91 9587683849 jangidrohit817@gmail.com LinkedIn GitHub Jaipur, Rajasthan
+￼
+PROFESSIONAL SUMMARY
+Frontend Developer with 2+ years of experience building scalable and high-performance web applications using
+React.js, Angular, and Next.js. Skilled in developing reusable UI components, optimizing performance, and
+integrating REST APIs and real-time systems using WebSocket. Experienced with modern UI libraries like Ant
+Design and implementing unit testing using Jasmine and Karma. Focused on writing clean, maintainable code and
+delivering seamless user experiences.
+
+TECHNICAL SKILLS
+Programming Languages: JavaScript, Typescript
+Frameworks/Libraries: React.js, Next.js, Angular, Redux, React Query (TanStack), Axios
+Styling & UI: HTML, CSS, SCSS, Tailwind CSS, Bootstrap, Material UI, Angular Material, Ant Design (AntD)
+Testing: Jasmine, Karma
+Tools & Platforms: Git, GitHub, Postman, Swagger, VS Code
+Core Concepts: RESTful APIs, WebSocket, Responsive Design, Object-Oriented Programming, ES6+
+
+WORK EXPERIENCE
+VertexPlus Technologies Limited November 2025 – Present
+Software Developer – Angular | Contract | On-site Jaipur, Rajasthan, India
+• XSwift - Logistics & Shipment Management Platform: Contributed to customer and admin panels, working across
+modules including Trip, Sites, Workflow, Device Inventory, Routes, Documents, Fuel & Maintenance, Receipt &
+Invoice, Customer Admin, Dashboards, Trip Reports, Safety Reports, Control Tower, Score Card, ePOD, Challan, Driver,
+Route, and XCAN Reports. Played a key role in the V2 UI upgrade by enhancing UI components and improving overall
+user experience. Handled end-to-end API integration, ensuring proper data mapping and smooth data flow across
+modules. Actively identified and resolved production-level issues related to API integration, state handling, and UI
+rendering. Implemented unit testing using Jasmine and Karma and managed loading states effectively to maintain
+application stability.
+InfoAnts LLP December 2024 – October 2025
+Frontend Developer | Full-time | Remote Noida, Uttar Pradesh, India
+• QGen - Lead Generation CMS: Developed a dynamic CMS using Angular and Tailwind CSS with a strong focus on
+reusable components and modular architecture. Built configurable sections such as CTAs, testimonials, and
+feature blocks, enabling non-technical users to manage content without code changes. Implemented dynamic
+routing, form handling, and validations to support flexible content structures, while ensuring responsive design
+across devices.
+• Backpacker - Tour Booking Platform: Developed a multilingual frontend using Next.js and Tailwind CSS, supporting
+dynamic content and localization. Built admin modules for managing tours, blogs, and destinations, and integrated
+payment gateways such as Stripe, Razorpay, and PayPal to handle secure transactions. Worked on improving page
+structure using SSR and dynamic imports to ensure smooth rendering and better user experience.
+• FireXch – Crypto-Based P2P Betting Platform: Developed admin and customer panels using Angular,
+TypeScript, and Tailwind CSS, focusing on responsive and interactive UI. Implemented real-time data updates
+using WebSocket for live betting activities. Built core modules including KYC verification, wallet management,
+and user administration, and handled API integration to ensure smooth data synchronization across features.
+Cynosure Technology Private Limited October 2023 – November 2024
+Junior Frontend Developer | Full-time | On-site Jaipur, Rajasthan, India
+• Timelabs HRMS – HR Management System: Developed a comprehensive HRMS using Angular, covering
+modules such as employee self-service (ESS), attendance, payroll, help desk, and onboarding/offboarding
+processes. Integrated biometric APIs for attendance tracking and implemented real-time data
+synchronization to ensure accurate and consistent data handling across the system.
+• CTPL Console – Admin Management Dashboard: Built an admin dashboard using React.js to manage
+subscriptions, user roles, and client configurations. Designed reusable components and implemented
+secure authentication using token-based systems, ensuring reliable access control and smooth data
+handling across modules.
+• Timelabs Website – Product & Marketing Site: Developed responsive product and pricing pages using React.js,
+focusing on reusable UI components and structured layouts to deliver a consistent user experience across
+different devices.
+• Cynosure Website – Company Profile & Services: Designed and developed a responsive company website
+using React.js, following a mobile-first approach and ensuring clear presentation of services, navigation,
+and overall user experience.
+
+EDUCATION
+Suresh Gyan Vihar University January 2026 – Present
+Master of Computer Applications (MCA) Jaipur, Rajasthan, India
+Compucom Institute of Technology and Management August 2021 – June 2024
+Bachelor of Computer Applications (BCA) Jaipur, Rajasthan, India
+
+CERTIFICATIONS
+• React - The Complete Guide (Incl. Next.js, Redux) – Udemy, 2022
+• Angular - The Complete Guide – Udemy, 2022
+• The Complete JavaScript Course: From Zero to Expert! - Udemy, 2022
+• Advanced CSS and Sass: Flexbox, Grid, Animations and More! – Udemy, 2022
+AWARDS & ACHIEVEMENTS
+• Emerging Talent Award: Awarded at Cynosure Technology for excellence in frontend module delivery and
+collaboration on HRMS projects.

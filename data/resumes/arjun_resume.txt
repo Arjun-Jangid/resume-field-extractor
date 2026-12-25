@@ -1,0 +1,57 @@
+ARJUN JANGIR
+Jaipur, Rajasthan | Open to Relocate Anywhere | +91 9950735451 | arjunjangid.0194@gmail.com
+https://www.linkedin.com/in/arjun-j-85a679302/ | https://github.com/Arjun-Jangid
+PROFESSIONAL SUMMARY
+Applied AI Engineer with 1 year 3 months of professional software engineering experience and hands-on experience
+independently building and deploying Generative AI and Agentic AI applications. Skilled in Python, FastAPI, LLMs, RAG,
+LangChain and LangGraph. Experienced in multi-step agent workflows, LLM-based query routing, tool calling, structured
+outputs, output validation and RAGAS-based evaluation.
+SKILLS
+Programming Languages: Python, JavaScript, SQL
+Generative AI & Agentic AI: LLMs, RAG, AI Agents, LangChain, LangGraph, Prompt Engineering, Multi-step Agent Workflows,
+LLM-based Routing, Tool Calling, Agent Orchestration, Embeddings, Semantic Search, Structured Outputs, Output Validation.
+Machine Learning & NLP: Scikit-learn, Pandas, NumPy, NLP, TF-IDF, Logistic Regression, Feature Engineering, Model
+Evaluation, RAGAS, Hyperparameter Optimization, Optuna
+Backend: FastAPI, REST APIs, API Integration, Backend Development
+Databases & Vector Stores: PostgreSQL, SQLite, ChromaDB, Vector Database
+Cloud & DevOps: AWS EC2, AWS S3, AWS IAM, AWS CloudWatch, Docker, GitHub Actions, CI/CD, Nginx, HTTPS, Linux
+Frontend & Tools: React.js, Git, GitHub, Jupyter Notebook, HTML, CSS
+PROJECTS
+Enterprise AI Support Agent Live Demo | GitHub
+Python, FastAPI, LangChain, LangGraph, RAG, Groq, Sentence Transformers, ChromaDB, SQLite, Docker, AWS
+• Independently designed and developed an enterprise AI support assistant using LangGraph and RAG to answer questions
+from user-uploaded business documents.
+• Built document ingestion pipelines for PDF, DOCX, and TXT files, covering extraction, chunking, embeddings, and retrieval.
+• Developed multi-step agentic workflows using LangGraph, with an LLM-based router to identify query intent and direct
+requests to specialized nodes.
+• Implemented specialized nodes for RAG-based document retrieval, calculator operations and web search.
+• Implemented ChromaDB integration with Sentence Transformers for semantic search and context retrieval.
+• Developed endpoints with JWT authentication, chat history management, and persistent user sessions.
+• Implemented RAGAS evaluation to measure Faithfulness, Answer Relevancy, Context Precision and Context Recall,
+identifying weaknesses in retrieval and response quality.
+• Containerized and deployed the application on AWS EC2 using Docker, Nginx, HTTPS, and GitHub Actions CI/CD.
+• Integrated AWS S3 for private document storage and CloudWatch for application monitoring.
+AI Resume Analyzer | Generative AI Application Live Demo | GitHub
+Python, FastAPI, LangGraph, LangChain, ChromaDB, LLMs, RAG, Docker
+• Built an LLM-powered resume analyzer using RAG for resume understanding and job matching.
+• Built semantic resume-to-job matching using embeddings, vector retrieval, and ChromaDB.
+• Implemented AI-generated resume scoring, skill-gap analysis, and personalized improvement recommendations.
+• Developed document parsing workflows to extract structured information from resumes.
+• Implemented structured LLM outputs and validation to ensure generated resume analysis results follow the expected structure
+Sentiment Analysis – End-to-End ML Web Application Live Demo | GitHub
+Python, Scikit-learn, FastAPI, React, Vercel, Render
+• Built an end-to-end NLP sentiment classification application using TF-IDF and Logistic Regression.
+• Developed a preprocessing pipeline including text cleaning, tokenization, lemmatization, and feature extraction.
+• Applied Optuna hyperparameter optimization and achieved 90% classification accuracy.
+• Developed FastAPI prediction APIs and integrated them with React, enabling end-to-end sentiment classification.
+WORK EXPERIENCE
+Software Engineer – Byto Labs Tech Pvt. Ltd. Jaipur | March 2023 – June 2024
+• Developed production web applications and integrated REST APIs to deliver end-to-end product features.
+• Built reusable React components and integrated backend APIs to support application functionality.
+• Debugged application issues, improved application performance, and followed software engineering best practices.
+EDUCATION
+Master of Computer Applications (MCA) – Online Mode Manipal University Jaipur | 2022 – 2026
+CGPA: 8.55/10
+Bachelor of Science (B.Sc.) Tagore PG College | 2019 – 2022
+CERTIFICATIONS
+Kaggle: Python, Pandas, Intro to Machine Learning, Intermediate Machine Learning, Feature Engineering
