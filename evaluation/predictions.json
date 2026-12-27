@@ -1,0 +1,1042 @@
+{
+  "resume_1": {
+    "name": "Marco Phillips",
+    "email": "mar_x33phillip@gmail.com",
+    "total_experience": 16.17,
+    "skills": [
+      "Curriculum Development",
+      "American History",
+      "United States History post-WWII",
+      "Differentiated Instruction",
+      "Student Assessment"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Peace Corps",
+        "job_title": "Secondary Education Volunteer",
+        "start_date": "2010-11",
+        "end_date": "2013-02"
+      },
+      {
+        "company_name": "Higher Achievement",
+        "job_title": "Educational Counselor",
+        "start_date": "2013-03",
+        "end_date": "2014-04"
+      },
+      {
+        "company_name": "Dumbarton Middle School",
+        "job_title": "History Teacher",
+        "start_date": "2014-05",
+        "end_date": "Present"
+      }
+    ]
+  },
+  "resume_2": {
+    "name": null,
+    "email": null,
+    "total_experience": 18.58,
+    "skills": [
+      "allergies",
+      "blood draws",
+      "budget",
+      "charts",
+      "coaching",
+      "CPR",
+      "decision making",
+      "EKGs",
+      "equipment maintenance",
+      "filling",
+      "financial",
+      "first aid",
+      "health education",
+      "hiring",
+      "immunizations",
+      "injections",
+      "instruction",
+      "inventory",
+      "inventory control",
+      "lab test",
+      "leadership",
+      "meetings",
+      "mentoring",
+      "office",
+      "Nursing",
+      "organizing",
+      "patient care",
+      "patient flow",
+      "preparing patient",
+      "Performance reviews",
+      "personnel",
+      "policies",
+      "presenting",
+      "problem solving",
+      "protocols",
+      "quality",
+      "Reporting",
+      "scheduling",
+      "Supervision",
+      "surgery",
+      "phone",
+      "triage",
+      "patient triage",
+      "urgent care",
+      "Vaccine",
+      "vital signs",
+      "wound care"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Company Name",
+        "job_title": "Clinical Supervisor / Registered Nurse",
+        "start_date": "2008-06",
+        "end_date": "Present"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Registered Nurse Clinical Care Coordinator- First Aid",
+        "start_date": "2015-05",
+        "end_date": "Present"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Nursing/Manager's assistant",
+        "start_date": null,
+        "end_date": null
+      }
+    ]
+  },
+  "resume_3": {
+    "name": "Alyssa Gregory",
+    "email": "alyssa.g@email.com",
+    "total_experience": 9.67,
+    "skills": [
+      "Bilingual",
+      "Computer Skills",
+      "English",
+      "Microsoft Office",
+      "Gaap",
+      "Communication Skills",
+      "Customer Service"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Honey Pot Accounting",
+        "job_title": "Assistant Accountant",
+        "start_date": "2017-05",
+        "end_date": null
+      },
+      {
+        "company_name": "Eupleu",
+        "job_title": "Junior Accountant",
+        "start_date": "2018-11",
+        "end_date": null
+      },
+      {
+        "company_name": "N/A",
+        "job_title": "Accountant",
+        "start_date": "2020-07",
+        "end_date": "Present"
+      }
+    ]
+  },
+  "resume_4": {
+    "name": "ARJUN JANGIR",
+    "email": "arjunjangid.0194@gmail.com",
+    "total_experience": 1.33,
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "LLMs",
+      "RAG",
+      "AI Agents",
+      "LangChain",
+      "LangGraph",
+      "Prompt Engineering",
+      "Multi-step Agent Workflows",
+      "LLM-based Routing",
+      "Tool Calling",
+      "Agent Orchestration",
+      "Embeddings",
+      "Semantic Search",
+      "Structured Outputs",
+      "Output Validation",
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "NLP",
+      "TF-IDF",
+      "Logistic Regression",
+      "Feature Engineering",
+      "Model Evaluation",
+      "RAGAS",
+      "Hyperparameter Optimization",
+      "Optuna",
+      "FastAPI",
+      "REST APIs",
+      "API Integration",
+      "Backend Development",
+      "PostgreSQL",
+      "SQLite",
+      "ChromaDB",
+      "Vector Database",
+      "AWS EC2",
+      "AWS S3",
+      "AWS IAM",
+      "AWS CloudWatch",
+      "Docker",
+      "GitHub Actions",
+      "CI/CD",
+      "Nginx",
+      "HTTPS",
+      "Linux",
+      "React.js",
+      "Git",
+      "GitHub",
+      "Jupyter Notebook",
+      "HTML",
+      "CSS"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Byto Labs Tech Pvt. Ltd.",
+        "job_title": "Software Engineer",
+        "start_date": "2023-03",
+        "end_date": "2024-06"
+      }
+    ]
+  },
+  "resume_5": {
+    "name": null,
+    "email": null,
+    "total_experience": 22.5,
+    "skills": [
+      "Eclectic Theoretical Approach",
+      "Client Centered Therapy",
+      "Gestalt Therapy",
+      "DBT - Dialectical Behavior Therapy",
+      "CBT - Cognitive Behavior Therapy",
+      "Mindfulness",
+      "Expressive therapies",
+      "Empathetic",
+      "Enthusiastic people person",
+      "Compassionate",
+      "Problem solving",
+      "Great organizational skills",
+      "Team player",
+      "Creative",
+      "Open minded",
+      "Dance/Movement",
+      "Music",
+      "Drama",
+      "Art",
+      "Creative Movement",
+      "Modern",
+      "Ballet",
+      "Jazz",
+      "Tap",
+      "Microsoft Office Suite",
+      "Word",
+      "Publisher",
+      "Excel",
+      "Power Point",
+      "Google Docs",
+      "Avator"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Company Name",
+        "job_title": "Sole Proprietor/ Artistic Director",
+        "start_date": "2004-01",
+        "end_date": "2011-01"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Dance/Movement Therapist - Clinical Mental Health Counselor Intern",
+        "start_date": "2011-08",
+        "end_date": "2012-08"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Dance Educator",
+        "start_date": "2012-02",
+        "end_date": "Present"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Dance/Movement Therapist - Clinical Mental Health Counselor",
+        "start_date": "2012-07",
+        "end_date": "Present"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Mental Health Counseling and Dance/Movement Therapy Intern",
+        "start_date": "2013-07",
+        "end_date": "2013-11"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Dance/Movement Therapist",
+        "start_date": "2014-09",
+        "end_date": "2014-11"
+      }
+    ]
+  },
+  "resume_6": {
+    "name": "Unclaimed Wolf",
+    "email": "unclaimed@email.com",
+    "total_experience": 9.58,
+    "skills": [
+      "Human Resources",
+      "Microsoft Powerpoint",
+      "Hris",
+      "Communication Skills",
+      "Microsoft Excel",
+      "Manufacturing",
+      "Microsoft Word"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Ethical Adoption Headquarters",
+        "job_title": "Human Resources Manager",
+        "start_date": "2017-06",
+        "end_date": null
+      },
+      {
+        "company_name": "Bagel Bay",
+        "job_title": "Manager Human Resources",
+        "start_date": "2018-09",
+        "end_date": null
+      },
+      {
+        "company_name": "Tag-Your-It",
+        "job_title": "Human Resources Manager",
+        "start_date": "2020-05",
+        "end_date": "Present"
+      }
+    ]
+  },
+  "resume_7": {
+    "name": null,
+    "email": null,
+    "total_experience": 11.75,
+    "skills": [
+      "Great People Skills",
+      "Microsoft Office",
+      "Fueling Aircrafts",
+      "Airport Ramp Knowledge",
+      "Private Pilot Knowledge",
+      "Worked at two Airports",
+      "Aircraft Knowledge",
+      "Invoice Knowledge",
+      "Customer Service Experience",
+      "Leadership",
+      "Team leadership",
+      "Outlook",
+      "Fast learner",
+      "Verbal Communication",
+      "Aviation Knowledge"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Company Name",
+        "job_title": "Event Staff",
+        "start_date": "2015-04",
+        "end_date": "2016-06"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Team Member",
+        "start_date": "2015-12",
+        "end_date": "2016-05"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Ramp Agent",
+        "start_date": "2016-07",
+        "end_date": "2017-03"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Line Service Technician",
+        "start_date": "2017-03",
+        "end_date": "Present"
+      }
+    ]
+  },
+  "resume_8": {
+    "name": null,
+    "email": null,
+    "total_experience": 1.08,
+    "skills": [
+      "Microsoft Excel",
+      "Microsoft PowerPoint",
+      "Microsoft Word",
+      "Microsoft Access",
+      "Minitab",
+      "Maple",
+      "Lingo",
+      "HTML Applications",
+      "SAP",
+      "Six Sigma",
+      "Detail-oriented",
+      "Analytical",
+      "Troubleshooting",
+      "Problem solving",
+      "Communication",
+      "Group dynamic",
+      "Time management",
+      "Organizational",
+      "Leadership"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Company Name",
+        "job_title": "Intern, Derivatives Operations",
+        "start_date": "2011-12",
+        "end_date": "2012-05"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Intern, Syndicated Loan Operations",
+        "start_date": "2012-06",
+        "end_date": "2012-12"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Associate, Investment Banking Operations",
+        "start_date": "2013-07",
+        "end_date": null
+      }
+    ]
+  },
+  "resume_9": {
+    "name": null,
+    "email": null,
+    "total_experience": 6.83,
+    "skills": [
+      "Core Java",
+      "JIRA",
+      "SQL",
+      "Microsoft Office",
+      "PowerPoint",
+      "Excel",
+      "Visio",
+      "Project",
+      "SharePoint",
+      "Web Designing",
+      "Analyst",
+      "Business works",
+      "Capacity planning",
+      "Coaching",
+      "Computer peripherals",
+      "Computer hardware",
+      "Computer Applications",
+      "Client",
+      "Customer satisfaction",
+      "Customer service",
+      "Documentation",
+      "Driving",
+      "Features",
+      "Functional",
+      "Leadership",
+      "Leadership skills",
+      "Logic",
+      "Mentoring",
+      "Windows operating systems",
+      "Word",
+      "Network",
+      "Policies",
+      "Presenting",
+      "Processes",
+      "Project Lead",
+      "Project management",
+      "Quality",
+      "Reporting",
+      "Sales",
+      "Sound",
+      "Staffing",
+      "Strategy",
+      "Strategic management",
+      "Supervision",
+      "Translating",
+      "Troubleshooting",
+      "Verbal communication skills",
+      "Written communication skills",
+      "Basic",
+      "Cable",
+      "Frame",
+      "Wise"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Kelly services",
+        "job_title": "Data Entry Specialist / Analyst",
+        "start_date": "2008-06",
+        "end_date": "2009-01"
+      },
+      {
+        "company_name": null,
+        "job_title": "Associate Analyst",
+        "start_date": "2009-02",
+        "end_date": "2009-11"
+      },
+      {
+        "company_name": null,
+        "job_title": "Associate Analyst",
+        "start_date": "2011-01",
+        "end_date": "2012-08"
+      },
+      {
+        "company_name": null,
+        "job_title": "Team Lead Senior Analyst",
+        "start_date": "2012-01",
+        "end_date": "2012-08"
+      },
+      {
+        "company_name": "Cognizant & Global Logic",
+        "job_title": "Operations / Project Lead for Multiple Projects",
+        "start_date": "2012-01",
+        "end_date": "2016-04"
+      }
+    ]
+  },
+  "resume_10": {
+    "name": null,
+    "email": null,
+    "total_experience": 28.92,
+    "skills": [
+      "budget",
+      "business development",
+      "Call Center",
+      "coaching",
+      "communication skills",
+      "consultant",
+      "credit",
+      "Customer Service",
+      "decision making",
+      "direction",
+      "documentation",
+      "Equity",
+      "senior management",
+      "external audits",
+      "Financial",
+      "funds",
+      "Government",
+      "hiring",
+      "human resource",
+      "Leadership",
+      "law",
+      "Legal",
+      "managing",
+      "mediation",
+      "meetings",
+      "Office",
+      "operations management",
+      "performance reviews",
+      "Pick",
+      "policies",
+      "Project management",
+      "quality",
+      "quality control",
+      "recording",
+      "Relationship management",
+      "securities",
+      "scripting",
+      "strategy",
+      "strategic",
+      "phone",
+      "Underwriting",
+      "Vendor management",
+      "website",
+      "Multi-unit operations management",
+      "Change implementation/project management",
+      "Relationship and vendor management",
+      "Call center/dialer operations",
+      "Strategic planning",
+      "Operational Risk"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Company Name",
+        "job_title": "Loan Officer",
+        "start_date": "1998-01",
+        "end_date": "2000-01"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Loan Processing Supervisor",
+        "start_date": "2000-01",
+        "end_date": "2001-01"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Customer Service and Collections Supervisor II",
+        "start_date": "2001-01",
+        "end_date": "2007-03"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Collections Supervisor II",
+        "start_date": "2007-03",
+        "end_date": "2009-09"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Lending Manager, VP",
+        "start_date": "2009-09",
+        "end_date": "2014-10"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Business Development Manager, VP",
+        "start_date": "2014-12",
+        "end_date": "Present"
+      }
+    ]
+  },
+  "resume_11": {
+    "name": "Mystery Fox",
+    "email": "mystery1@email.com",
+    "total_experience": 10.92,
+    "skills": [
+      "Bilingual",
+      "Computer Skills",
+      "Teaching",
+      "Writing Skills",
+      "Childcare",
+      "Communication Skills",
+      "Behavior Management"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Happy Acres",
+        "job_title": "Senior Teacher",
+        "start_date": "2016-02",
+        "end_date": null
+      },
+      {
+        "company_name": "Maybelline Cosmetics",
+        "job_title": "Customer Service",
+        "start_date": "2017-12",
+        "end_date": null
+      },
+      {
+        "company_name": "Teaching Schools",
+        "job_title": "Teacher",
+        "start_date": "2019-04",
+        "end_date": "Present"
+      }
+    ]
+  },
+  "resume_12": {
+    "name": "Mystery Tiger",
+    "email": "mysterytiger@email.com",
+    "total_experience": 10.58,
+    "skills": [
+      "Analysis Skills",
+      "Customer Service",
+      "English",
+      "Leadership",
+      "Microsoft Office",
+      "Communication Skills",
+      "Management"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Med-Ass",
+        "job_title": "Supervisor",
+        "start_date": "2016-06",
+        "end_date": null
+      },
+      {
+        "company_name": "Quiz Software",
+        "job_title": "General Manager",
+        "start_date": "2018-01",
+        "end_date": null
+      },
+      {
+        "company_name": "Awesome Oleo",
+        "job_title": "Operations Manager",
+        "start_date": "2020-01",
+        "end_date": "Present"
+      }
+    ]
+  },
+  "resume_13": {
+    "name": "Nameless Bird",
+    "email": "namelessbird@email.com",
+    "total_experience": 11.08,
+    "skills": [
+      "Rest",
+      "Sql",
+      "Communication Skills",
+      "Git",
+      "Oracle",
+      "Python",
+      "Java"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Mathworks",
+        "job_title": "Mulesoft Developer",
+        "start_date": "2015-12",
+        "end_date": null
+      },
+      {
+        "company_name": "Aem Development",
+        "job_title": "Aem Developer",
+        "start_date": "2017-12",
+        "end_date": null
+      },
+      {
+        "company_name": "Koala Basement",
+        "job_title": "Developer",
+        "start_date": "2019-05",
+        "end_date": "Present"
+      }
+    ]
+  },
+  "resume_14": {
+    "name": null,
+    "email": null,
+    "total_experience": 1.08,
+    "skills": [
+      "Unity 5",
+      "Unreal Engine 4",
+      "3D",
+      "Photoshop",
+      "Animation",
+      "game design",
+      "Lighting",
+      "Maya",
+      "Modeling",
+      "Painter",
+      "people skills",
+      "quality",
+      "reality",
+      "Rendering",
+      "Sales",
+      "Sound",
+      "Sound Design",
+      "Texture",
+      "Marketing",
+      "VR"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Company Name",
+        "job_title": "Game Tester",
+        "start_date": "2016-01",
+        "end_date": null
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "VR Designer",
+        "start_date": "2017-01",
+        "end_date": null
+      }
+    ]
+  },
+  "resume_15": {
+    "name": "Derek Callahan",
+    "email": "derekcallahan@email.com",
+    "total_experience": 11.58,
+    "skills": [
+      "Preventive Maintenance",
+      "Electrical Systems (480V)",
+      "HVAC Maintenance",
+      "Plumbing Repairs",
+      "Hydraulic & Pneumatic Systems",
+      "CMMS (Fiix)",
+      "Blueprint Reading",
+      "OSHA 30",
+      "Welding & Fabrication",
+      "Work Order Management"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Greenfield Apartment Communities",
+        "job_title": "Maintenance Technician",
+        "start_date": "2015-06",
+        "end_date": null
+      },
+      {
+        "company_name": "Franklin County Facilities Management",
+        "job_title": "Maintenance Technician II",
+        "start_date": "2017-03",
+        "end_date": null
+      },
+      {
+        "company_name": "Apex Manufacturing Group",
+        "job_title": "Lead Maintenance Technician",
+        "start_date": "2020-01",
+        "end_date": "Present"
+      }
+    ]
+  },
+  "resume_16": {
+    "name": "Nameless Wolf",
+    "email": "wolf@email.com",
+    "total_experience": 10.25,
+    "skills": [
+      "Manufacturing",
+      "Mechanic Experience",
+      "Automotive Diagnostics",
+      "Computer Skills",
+      "Maintenance",
+      "Mechanical Knowledge",
+      "Hand Tools"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Tire Tyme",
+        "job_title": "Tire Tech",
+        "start_date": "2016-10",
+        "end_date": null
+      },
+      {
+        "company_name": "Happy Value Packaging",
+        "job_title": "Warehouse Associate",
+        "start_date": "2018-07",
+        "end_date": null
+      },
+      {
+        "company_name": "Diesel Point Out",
+        "job_title": "Mechanic",
+        "start_date": "2019-10",
+        "end_date": "Present"
+      }
+    ]
+  },
+  "resume_17": {
+    "name": "Navdesh Bird",
+    "email": "birdnavdesh@email.com",
+    "total_experience": 11.58,
+    "skills": [
+      "Typing",
+      "Contracts",
+      "Microsoft Word",
+      "Microsoft Excel",
+      "Office Experience",
+      "Clerical Experience",
+      "Paralegal"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Pay Day",
+        "job_title": "Cashier",
+        "start_date": "2015-06",
+        "end_date": null
+      },
+      {
+        "company_name": "Bell",
+        "job_title": "Cashier",
+        "start_date": "2017-06",
+        "end_date": null
+      },
+      {
+        "company_name": "Legal Desk",
+        "job_title": "Legal Clerk",
+        "start_date": "2019-01",
+        "end_date": "Present"
+      }
+    ]
+  },
+  "resume_18": {
+    "name": null,
+    "email": null,
+    "total_experience": 21.42,
+    "skills": [
+      "Health coaching",
+      "Nutrition",
+      "Alternative medicine",
+      "Exercise physiology",
+      "Behavioral change",
+      "Culturally sensitive",
+      "Multiple coaching methodologies",
+      "Communication skills",
+      "Open nonjudgmental space",
+      "Patient-centered",
+      "Solution-focused",
+      "Positive psychology",
+      "Co-active coaching",
+      "Transtheoretical model",
+      "Motivational interviewing",
+      "Self-determination theory",
+      "Acceptance and commitment therapy",
+      "Art",
+      "Balance",
+      "Coaching",
+      "Counseling",
+      "Client management",
+      "Harvard collaboration",
+      "Instruction",
+      "Active listening",
+      "Leadership",
+      "Research",
+      "Stress management",
+      "Sales"
+    ],
+    "employment_history": [
+      {
+        "company_name": null,
+        "job_title": "Principal, Life and Wellness Coach",
+        "start_date": "2005-08",
+        "end_date": "2008-10"
+      },
+      {
+        "company_name": null,
+        "job_title": "Wellness Coach and Fitness Specialist",
+        "start_date": "2006-05",
+        "end_date": "2008-10"
+      },
+      {
+        "company_name": null,
+        "job_title": "Practical Examiner, Master Class Instructor",
+        "start_date": "2008-01",
+        "end_date": "2009-07"
+      },
+      {
+        "company_name": null,
+        "job_title": "Health Coach",
+        "start_date": "2008-10",
+        "end_date": "Present"
+      }
+    ]
+  },
+  "resume_19": {
+    "name": "ROHIT JANGID",
+    "email": "jangidrohit817@gmail.com",
+    "total_experience": 3.25,
+    "skills": [
+      "JavaScript",
+      "Typescript",
+      "React.js",
+      "Next.js",
+      "Angular",
+      "Redux",
+      "React Query (TanStack)",
+      "Axios",
+      "HTML",
+      "CSS",
+      "SCSS",
+      "Tailwind CSS",
+      "Bootstrap",
+      "Material UI",
+      "Angular Material",
+      "Ant Design (AntD)",
+      "Jasmine",
+      "Karma",
+      "Git",
+      "GitHub",
+      "Postman",
+      "Swagger",
+      "VS Code",
+      "RESTful APIs",
+      "WebSocket",
+      "Responsive Design",
+      "Object-Oriented Programming",
+      "ES6+"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Cynosure Technology Private Limited",
+        "job_title": "Junior Frontend Developer",
+        "start_date": "2023-10",
+        "end_date": "2024-11"
+      },
+      {
+        "company_name": "InfoAnts LLP",
+        "job_title": "Frontend Developer",
+        "start_date": "2024-12",
+        "end_date": "2025-10"
+      },
+      {
+        "company_name": "VertexPlus Technologies Limited",
+        "job_title": "Software Developer \u2013 Angular",
+        "start_date": "2025-11",
+        "end_date": "Present"
+      }
+    ]
+  },
+  "resume_20": {
+    "name": null,
+    "email": null,
+    "total_experience": 22.58,
+    "skills": [
+      "New employee orientations",
+      "Maintains confidentiality",
+      "Recruiting",
+      "Employee relations",
+      "Off-boarding",
+      "Performance management strategies",
+      "Quickbooks",
+      "Sequoia",
+      "Taleo",
+      "Google Drive",
+      "Google Calendar",
+      "Microsoft Office Suite",
+      "Word",
+      "Excel",
+      "PowerPoint",
+      "art",
+      "bookkeeping",
+      "charts",
+      "Cisco",
+      "client relations",
+      "database",
+      "designing",
+      "diagnosis",
+      "e-mail",
+      "filing",
+      "financial",
+      "government",
+      "hiring",
+      "HR",
+      "leadership",
+      "managing",
+      "mail",
+      "office",
+      "multimedia",
+      "organizing",
+      "Organizational",
+      "payroll",
+      "performance management",
+      "Persuasion",
+      "progress",
+      "Psychology",
+      "recruiting",
+      "Research",
+      "research design",
+      "sales",
+      "spreadsheets",
+      "Statistics",
+      "tax",
+      "taxes",
+      "telecommunication",
+      "phone",
+      "content writing"
+    ],
+    "employment_history": [
+      {
+        "company_name": "Company Name",
+        "job_title": "Administrative Assistant",
+        "start_date": "2004-06",
+        "end_date": "2014-10"
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "HR Manager",
+        "start_date": "2014-07",
+        "end_date": null
+      },
+      {
+        "company_name": "Company Name",
+        "job_title": "Recruiting Coordinator",
+        "start_date": "2014-10",
+        "end_date": "Present"
+      }
+    ]
+  }
+}

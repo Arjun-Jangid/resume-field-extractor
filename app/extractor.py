@@ -14,7 +14,6 @@ def fields_extractor(RESUMES_PATH):
     result = extract_resume_fields(resume_text=resume_data)
     total_experience = calculate_total_experience(result.employment_history) / 12
     result.total_experience = round(total_experience, 2)
-
-    print("\nResult:",result)
+    
 
 fields_extractor(RESUMES_PATH)
